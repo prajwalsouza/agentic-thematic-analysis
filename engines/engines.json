@@ -1,0 +1,8 @@
+{
+ "about": "The reference engines. Each reads Thematic files and answers the same commands with the same JSON; tests/conformance.py checks that. The server starts them as separate processes, exactly as listed here.",
+ "engines": [
+  {"id": "python", "name": "Python", "run": ["python3", "thematic/thematic.py"], "needs": "Python 3.9 or later"},
+  {"id": "javascript", "name": "JavaScript", "run": ["node", "thematic/thematic.js"], "needs": "Node 18 or later"},
+  {"id": "rust", "name": "Rust", "run": ["thematic/rust/target/release/thematic"], "needs": "A release build", "build": ["cargo", "build", "--release", "--manifest-path", "thematic/rust/Cargo.toml"]}
+ ]
+}

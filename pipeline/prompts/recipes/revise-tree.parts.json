@@ -1,0 +1,44 @@
+[
+ {
+  "key": "tree",
+  "label": "The tree with its counts",
+  "starts": "You are revising",
+  "why": "The model sees how many items landed where."
+ },
+ {
+  "key": "misfits",
+  "label": "Where it does not fit",
+  "starts": "Items that fit NO tag",
+  "why": "Unplaced and loose items show where the tree is wrong."
+ },
+ {
+  "key": "size",
+  "label": "Cleaner, not longer",
+  "starts": "Task: return a revised tree",
+  "why": "Small models add a tag for every odd item. Every new node must be paid for by a merge."
+ },
+ {
+  "key": "evidence",
+  "label": "Two items or more",
+  "starts": "- Add a tag only when",
+  "why": "One odd item never earns its own tag."
+ },
+ {
+  "key": "merge",
+  "label": "Merge overlaps, widen definitions",
+  "starts": "- Actively look",
+  "why": "A loose fit usually means a definition is too narrow."
+ },
+ {
+  "key": "ids",
+  "label": "Keep ids stable",
+  "starts": "- Keep a node's id",
+  "why": "Stable ids let the file record the revision as moves and renames, not a new tree."
+ },
+ {
+  "key": "whole",
+  "label": "Return the whole tree",
+  "starts": "- Return the WHOLE",
+  "why": "A node left out is deleted, so the model must list every node."
+ }
+]

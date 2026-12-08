@@ -1,0 +1,5 @@
+# Thematic files are append-only JSON lines: keep both sides when two branches append; `thematic.py check` then finds real conflicts.
+*.thematic.jsonl merge=union
+
+# PDF fixtures must keep their exact bytes for source fingerprints.
+*.pdf binary

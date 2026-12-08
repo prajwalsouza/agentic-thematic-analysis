@@ -1,0 +1,8 @@
+{"type":"object","additionalProperties":false,"required":["sections","notes"],"properties":{
+ "notes":{"type":"string"},
+ "sections":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["heading","answers","paragraphs"],"properties":{
+  "heading":{"type":"string"},"answers":{"type":"array","items":{"type":"integer"}},
+  "paragraphs":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["sentences"],"properties":{
+   "sentences":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["text","role","cite_tags","cite_practices"],"properties":{
+    "text":{"type":"string"},"role":{"type":"string","enum":["finding","interpretation","caution"]},
+    "cite_tags":{"type":"array","items":{"type":"string"}},"cite_practices":{"type":"array","items":{"type":"string"}}}}}}}}}}}}}

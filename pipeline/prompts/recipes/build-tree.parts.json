@@ -1,0 +1,50 @@
+[
+ {
+  "key": "items",
+  "label": "Every piece of advice",
+  "starts": "Below is every piece",
+  "why": "The whole list in one call, so the tree is built from everything at once rather than piece by piece."
+ },
+ {
+  "key": "goal",
+  "label": "A tree that makes sense",
+  "starts": "Task: organise ALL",
+  "why": "The goal is a path a learner can follow from broad to specific, not a neat-looking taxonomy."
+ },
+ {
+  "key": "depth",
+  "label": "Depth follows the material",
+  "starts": "- Depth follows",
+  "why": "No fixed number of levels. Some ideas need two, others five."
+ },
+ {
+  "key": "siblings",
+  "label": "Siblings of one kind",
+  "starts": "- Each node splits",
+  "why": "Each level splits by one idea, so a reader can see why things sit together."
+ },
+ {
+  "key": "shape",
+  "label": "No single children, no crowds",
+  "starts": "- A node with only one child",
+  "why": "Two simple rules that catch most badly shaped trees."
+ },
+ {
+  "key": "leaves",
+  "label": "Leaves are advice",
+  "starts": "- The leaves are",
+  "why": "The specific tips live at the leaves, written as the advice itself."
+ },
+ {
+  "key": "bottomup",
+  "label": "From the data, in her words",
+  "starts": "- Build from what",
+  "why": "Built bottom-up from what she actually says, keeping her own named methods."
+ },
+ {
+  "key": "format",
+  "label": "A flat list of nodes",
+  "starts": "- Return the tree as a flat list",
+  "why": "Each node names its parent, the same shape a Thematic file stores, and easy for a model to write."
+ }
+]

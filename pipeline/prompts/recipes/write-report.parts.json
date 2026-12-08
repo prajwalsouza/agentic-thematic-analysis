@@ -1,0 +1,8 @@
+[
+ {"key": "rule", "label": "How the call works", "starts": "How you are working", "why": "The stage's rule: one call sees the questions, the tree, the recipes' regions and samples of evidence, never the recipes themselves."},
+ {"key": "questions", "label": "The questions", "starts": "The questions the report", "why": "The report is organised around what the study asks."},
+ {"key": "tree", "label": "The codebook with counts", "starts": "The codebook (tag tree)", "why": "How many recipes use each tag, and from which regions, so claims about what is shared and what differs can be counted."},
+ {"key": "sources", "label": "The recipes", "starts": "The recipes, one per line", "why": "Each recipe's region and tradition, so the evidence can be compared by place."},
+ {"key": "evidence", "label": "The evidence", "starts": "Evidence: for each tag", "why": "Exact words to cite, so every finding stays one step from the recipes."},
+ {"key": "task", "label": "The task", "starts": "Task: write the report", "why": "Sections per question, full explained prose, every finding cited, honest counts and no outside knowledge."}
+]

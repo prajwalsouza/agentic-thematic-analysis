@@ -1,0 +1,37 @@
+{"type":"project","id":"project","thematic":"0.1","name":"Links “and” unicode inside","about":"Deep links of every kind.","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"tool:t","kind":"tool","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:a","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:b","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:pdf","kind":"pdf","date":"2026-01-02","file":{"path":"r.pdf"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:img","kind":"image","date":"2026-01-01","file":{"path":"p.jpg","mime":"image/jpeg"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:vid","kind":"video","file":{"path":"v.mp4"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:yt","kind":"video","url":"https://www.youtube.com/watch?v=abc","date":"2025-12-31","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:web","kind":"web","url":"https://example.org/page","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:txt","kind":"text","file":{"path":"notes.txt"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:xls","kind":"spreadsheet","file":{"path":"d.xlsx"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:pdf","source":"s:pdf","loc":{"page":7,"line":12,"box":[0.12,0.4,0.7,0.06]},"say":"PDF","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:img","source":"s:img","loc":{"box":[0.31,0.22,0.18,0.25]},"quote":"img words","check":"ok","say":"Image","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:vid","source":"s:vid","loc":{"start":95.2,"end":101},"say":"Video","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:vid2","source":"s:vid","loc":{"start":12.0,"end":15},"say":"Video whole seconds","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:yt","source":"s:yt","loc":{"start":74.9},"say":"YouTube","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:web","source":"s:web","loc":{"quote":"salt the water (a lot) / don't"},"say":"Web","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:txt","source":"s:txt","loc":{"lines":[41,44]},"say":"Text lines","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:txt1","source":"s:txt","loc":{"line":3},"say":"Text line","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:xls","source":"s:xls","loc":{"sheet":"Round 2","cells":"B4:D9"},"say":"Sheet","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:many","source":"s:vid","loc":[{"start":5},{"field":"caption"}],"say":"Two places","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:a","label":"Alpha","order":2,"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:b","label":"Beta","order":1,"def":"Comes first","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:b1","label":"Beta one","parent":"c:b","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:b1a","label":"Deep","parent":"c:b1","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:b2","label":"Another","parent":"c:b","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:pdf","excerpt":"x:pdf","code":"c:b1a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:img","excerpt":"x:img","code":"c:b1a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:vid","excerpt":"x:vid","code":"c:b1","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:vid2","excerpt":"x:vid2","code":"c:b2","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:yt","excerpt":"x:yt","code":"c:a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:web","excerpt":"x:web","code":"c:a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:txt","excerpt":"x:txt","code":"c:b2","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:txt1","excerpt":"x:txt1","code":"c:b1a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:xls","excerpt":"x:xls","code":"c:a","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:x:many","excerpt":"x:many","code":"c:b","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"assign","id":"a:also","excerpt":"x:pdf","code":"c:a","primary":false,"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}

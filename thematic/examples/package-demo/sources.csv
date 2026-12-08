@@ -1,0 +1,4 @@
+file,title,date,role,age,consent
+p01.txt,Interview with P1,2026-03-02,teacher,41,yes
+p02.txt,Interview with P2,2026-03-05,student,19,yes
+p03.md,Workshop notes,2026-04-11,,,

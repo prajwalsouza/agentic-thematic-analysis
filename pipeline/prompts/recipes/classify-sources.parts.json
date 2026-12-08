@@ -1,0 +1,5 @@
+[
+ {"key": "rule", "label": "How the call works", "starts": "How you are working", "why": "The stage's rule: the call sees each recipe's description, not its text or anyone's codes."},
+ {"key": "sources", "label": "The recipes", "starts": "Below is every recipe", "why": "Only the title, site, style and language, so the region is read from what the search recorded."},
+ {"key": "task", "label": "The task", "starts": "Task: for EVERY recipe", "why": "A broad region from a fixed list, so recipes can be counted and compared by region; the named tradition in the recipe's own words; and how far the version keeps to tradition."}
+]

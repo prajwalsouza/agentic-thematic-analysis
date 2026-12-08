@@ -1,0 +1,26 @@
+[
+ {
+  "key": "branches",
+  "label": "The branches with examples",
+  "starts": "Below is a codebook",
+  "why": "Each branch with a few examples, so links come from the advice, not the names."
+ },
+ {
+  "key": "task",
+  "label": "How the branches relate",
+  "starts": "Task: draw the map",
+  "why": "A flowchart of the creator's process: what comes before what."
+ },
+ {
+  "key": "rel",
+  "label": "A few kinds of arrow",
+  "starts": "- \"rel\" is",
+  "why": "A small vocabulary of relations keeps the map readable."
+ },
+ {
+  "key": "evidence",
+  "label": "Every arrow has evidence",
+  "starts": "- Only draw a link",
+  "why": "Each link names the items that show it, so it can be checked."
+ }
+]

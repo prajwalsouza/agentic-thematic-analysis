@@ -1,0 +1,3 @@
+{"type":"object","additionalProperties":false,"required":["candidates"],"properties":{
+ "candidates":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["url","site","title","variant","why"],"properties":{
+  "url":{"type":"string"},"site":{"type":"string"},"title":{"type":"string"},"variant":{"type":"string"},"why":{"type":"string"}}}}}}

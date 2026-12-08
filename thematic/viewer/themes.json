@@ -1,0 +1,497 @@
+{
+ "about": "The viewer's and the documentation's themes, from TraceCite's Appearance. Tokens live in theme-tokens.css; palettes are [data-palette] rules there. fonts is a Google Fonts css2 query, loaded only when the theme is chosen.",
+ "default": "matte",
+ "themes": [
+  {
+   "id": "matte",
+   "name": "Matte Black",
+   "mode": "dark",
+   "about": "Soft black, quiet greys. The default.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Lavender"
+    ],
+    [
+     "sage",
+     "Sage"
+    ],
+    [
+     "sky",
+     "Sky"
+    ],
+    [
+     "rose",
+     "Rose"
+    ],
+    [
+     "copper",
+     "Copper"
+    ]
+   ]
+  },
+  {
+   "id": "pitch",
+   "name": "Pitch Black",
+   "mode": "dark",
+   "about": "True black, for dark rooms and OLED screens.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Lavender"
+    ],
+    [
+     "sage",
+     "Sage"
+    ],
+    [
+     "sky",
+     "Sky"
+    ],
+    [
+     "rose",
+     "Rose"
+    ],
+    [
+     "copper",
+     "Copper"
+    ]
+   ]
+  },
+  {
+   "id": "minimal",
+   "name": "Clean Minimalist",
+   "mode": "light",
+   "about": "Warm paper, one ink, one accent.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Lavender"
+    ],
+    [
+     "sage",
+     "Sage"
+    ],
+    [
+     "sky",
+     "Sky"
+    ],
+    [
+     "rose",
+     "Rose"
+    ]
+   ]
+  },
+  {
+   "id": "blackboard",
+   "name": "Blackboard",
+   "mode": "light",
+   "about": "Hand-drawn outlines on dotted paper. Playful.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Dotted"
+    ],
+    [
+     "graph",
+     "Graph"
+    ],
+    [
+     "manila",
+     "Manila"
+    ],
+    [
+     "eraser",
+     "Eraser"
+    ],
+    [
+     "slate",
+     "Slate"
+    ]
+   ]
+  },
+  {
+   "id": "neumorphism",
+   "name": "Neumorphism",
+   "mode": "light",
+   "about": "One soft colour; depth from light and shadow.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Lavender"
+    ],
+    [
+     "sage",
+     "Sage"
+    ],
+    [
+     "sky",
+     "Sky"
+    ],
+    [
+     "rose",
+     "Rose"
+    ],
+    [
+     "dark",
+     "Dark"
+    ]
+   ]
+  },
+  {
+   "id": "textbook-light",
+   "name": "Textbook Light",
+   "mode": "light",
+   "about": "Apricot pastels on cream. Literata headings, Nunito text.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Apricot"
+    ],
+    [
+     "parchment",
+     "Parchment"
+    ],
+    [
+     "kraft",
+     "Kraft"
+    ],
+    [
+     "sepia",
+     "Sepia"
+    ],
+    [
+     "celadon",
+     "Celadon"
+    ]
+   ]
+  },
+  {
+   "id": "textbook-dark",
+   "name": "Textbook Dark",
+   "mode": "dark",
+   "about": "The same apricot book, by lamplight.",
+   "fonts": "",
+   "palettes": [
+    [
+     "",
+     "Lamplight"
+    ],
+    [
+     "walnut",
+     "Walnut"
+    ],
+    [
+     "ink",
+     "Ink"
+    ],
+    [
+     "forest",
+     "Forest"
+    ]
+   ]
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "mode": "light",
+   "about": "Pastel paper: sage and cream.",
+   "fonts": "family=Raleway:wght@400;600;700",
+   "palettes": [
+    [
+     "",
+     "Sage"
+    ],
+    [
+     "white",
+     "White"
+    ],
+    [
+     "mist",
+     "Mist"
+    ],
+    [
+     "clay",
+     "Clay"
+    ],
+    [
+     "lavender",
+     "Lavender"
+    ],
+    [
+     "rose",
+     "Rose"
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "name": "Book",
+   "mode": "light",
+   "about": "Calm, warm paper and a bookish serif, like a reading app at its quietest.",
+   "fonts": "family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400",
+   "palettes": [
+    [
+     "",
+     "Calm"
+    ],
+    [
+     "paper",
+     "Paper"
+    ],
+    [
+     "quiet",
+     "Quiet"
+    ],
+    [
+     "night",
+     "Night"
+    ]
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "name": "Whiteboard",
+   "mode": "light",
+   "about": "Blackboard's bright sibling: marker lines on a white board.",
+   "fonts": "family=Kalam:wght@400;700",
+   "palettes": [
+    [
+     "",
+     "Marker"
+    ],
+    [
+     "grid",
+     "Grid"
+    ],
+    [
+     "sticky",
+     "Sticky note"
+    ],
+    [
+     "glass",
+     "Glass board"
+    ]
+   ]
+  },
+  {
+   "id": "magazine",
+   "name": "Magazine",
+   "mode": "light",
+   "about": "Opinionated editorial: huge headlines, heavy rules, drop caps.",
+   "fonts": "family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400",
+   "palettes": [
+    [
+     "",
+     "Violet"
+    ],
+    [
+     "newsprint",
+     "Newsprint"
+    ],
+    [
+     "ochre",
+     "Ochre"
+    ],
+    [
+     "noir",
+     "Noir"
+    ]
+   ]
+  },
+  {
+   "id": "field-guide",
+   "name": "Field Guide",
+   "mode": "light",
+   "about": "A quiet nature book: white paper, a Futura-like sans, stone-olive titles and wide-spaced capitals.",
+   "fonts": "family=Jost:ital,wght@0,300..600;1,300..600",
+   "palettes": [
+    [
+     "",
+     "Stone"
+    ],
+    [
+     "lichen",
+     "Lichen"
+    ],
+    [
+     "twig",
+     "Twig"
+    ],
+    [
+     "mist",
+     "Mist"
+    ]
+   ]
+  },
+  {
+   "id": "field-guide-night",
+   "name": "Field Guide Night",
+   "mode": "dark",
+   "about": "The same field guide, read by a campfire.",
+   "fonts": "family=Jost:ital,wght@0,300..600;1,300..600",
+   "palettes": [
+    [
+     "",
+     "Night"
+    ],
+    [
+     "moss",
+     "Moss"
+    ],
+    [
+     "dusk",
+     "Dusk"
+    ]
+   ]
+  },
+  {
+   "id": "rubric",
+   "name": "Rubric",
+   "mode": "light",
+   "about": "An early printed book in two inks: EB Garamond on ivory, red for headings and initials.",
+   "fonts": "family=EB+Garamond:ital,wght@0,400..700;1,400..700",
+   "palettes": [
+    [
+     "",
+     "Vermilion"
+    ],
+    [
+     "illuminated",
+     "Illuminated"
+    ],
+    [
+     "lapis",
+     "Lapis"
+    ],
+    [
+     "vellum",
+     "Vellum"
+    ],
+    [
+     "candle",
+     "Candlelight"
+    ]
+   ]
+  },
+  {
+   "id": "terminal",
+   "name": "Terminal",
+   "mode": "dark",
+   "about": "A phosphor screen: monospace, markdown marks and a blinking cursor.",
+   "fonts": "family=JetBrains+Mono:ital,wght@0,400..700;1,400..700",
+   "palettes": [
+    [
+     "",
+     "Phosphor"
+    ],
+    [
+     "amber",
+     "Amber"
+    ],
+    [
+     "mono",
+     "Mono"
+    ],
+    [
+     "printout",
+     "Printout"
+    ]
+   ]
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "mode": "dark",
+   "about": "A technical drawing: white lines on a blue grid, a ruled title block, dashed outlines.",
+   "fonts": "family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400",
+   "palettes": [
+    [
+     "",
+     "Blueprint"
+    ],
+    [
+     "cyanotype",
+     "Cyanotype"
+    ],
+    [
+     "night",
+     "Night"
+    ],
+    [
+     "whiteprint",
+     "Whiteprint"
+    ]
+   ]
+  },
+  {
+   "id": "lab-notebook",
+   "name": "Lab Notebook",
+   "mode": "light",
+   "about": "Squared paper, handwritten headings in blue ink, typed quotes and a highlighter.",
+   "fonts": "family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400",
+   "palettes": [
+    [
+     "",
+     "Grid"
+    ],
+    [
+     "ruled",
+     "Ruled"
+    ],
+    [
+     "dot",
+     "Dot grid"
+    ],
+    [
+     "carbon",
+     "Carbon copy"
+    ]
+   ]
+  },
+  {
+   "id": "case-file",
+   "name": "Case File",
+   "mode": "light",
+   "about": "A typed report in a manila folder, with sources clipped on as index cards.",
+   "fonts": "family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400",
+   "palettes": [
+    [
+     "",
+     "Manila"
+    ],
+    [
+     "kraft",
+     "Kraft"
+    ],
+    [
+     "bluefolder",
+     "Blue folder"
+    ],
+    [
+     "noir",
+     "Noir"
+    ]
+   ]
+  }
+ ],
+ "flipsLight": [
+  "terminal:printout",
+  "blueprint:whiteprint"
+ ],
+ "flipsDark": [
+  "neumorphism:dark",
+  "case-file:noir",
+  "rubric:candle",
+  "blackboard:slate",
+  "book:night",
+  "whiteboard:glass",
+  "magazine:noir"
+ ]
+}

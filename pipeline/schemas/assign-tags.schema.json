@@ -1,0 +1,3 @@
+{"type":"object","additionalProperties":false,"required":["assignments"],"properties":{
+ "assignments":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["key","tag","also","fit","comment"],"properties":{
+  "key":{"type":"string"},"tag":{"type":"string"},"also":{"type":"string"},"fit":{"type":"string","enum":["good","loose"]},"comment":{"type":"string"}}}}}}

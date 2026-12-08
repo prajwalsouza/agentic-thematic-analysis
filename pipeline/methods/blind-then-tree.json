@@ -1,0 +1,11 @@
+{
+ "name": "Code each video blind, then build the tree",
+ "about": "Each video is read by a fresh call that sees only that video. Once five videos are coded, a first tree is built from their notes, and from then on each video's advice is placed on the tree as soon as it is read. When every video is placed, the tree is revised from what fit loosely or nowhere, and everything is placed again.",
+ "stages": [
+  {"id": "code", "does": "code", "agent": "model:luna-extract", "unit": "source", "sees": ["source"], "context": "fresh", "parallel": 3},
+  {"id": "tree", "does": "structure", "agent": "model:luna-tree", "unit": "all", "sees": ["excerpt"], "context": "fresh", "after": "code", "early": 5},
+  {"id": "place", "does": "place", "agent": "model:luna-assign", "unit": "batch", "batch": 60, "sees": ["code", "excerpt"], "context": "fresh", "with": "code", "parallel": 2},
+  {"id": "revise", "does": "revise", "agent": "model:luna-revise", "unit": "all", "sees": ["code", "excerpt", "assign"], "context": "fresh", "after": "place", "replace": true, "parallel": 2},
+  {"id": "links", "does": "link", "agent": "model:luna-links", "unit": "all", "sees": ["code", "excerpt"], "context": "fresh", "after": "revise"}
+ ]
+}

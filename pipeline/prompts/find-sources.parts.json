@@ -1,0 +1,38 @@
+[
+ {
+  "key": "rule",
+  "label": "How the call works",
+  "starts": "How you are working",
+  "why": "The stage's rule from the study's method, so the model knows it only makes a list and others fetch each page."
+ },
+ {
+  "key": "study",
+  "label": "The study",
+  "starts": "Study:",
+  "why": "The question the sources are for."
+ },
+ {
+  "key": "brief",
+  "label": "What to look for",
+  "starts": "What to look for:",
+  "why": "The stage's brief: how wide to cast the net."
+ },
+ {
+  "key": "already",
+  "label": "Pages already tried",
+  "starts": "Pages already tried",
+  "why": "A later search adds to the package, so it is told what earlier searches tried and spends its list on new pages and new sites."
+ },
+ {
+  "key": "task",
+  "label": "The task",
+  "starts": "Task: search the web",
+  "why": "What a good page looks like, so the list holds whole sources rather than videos or shops."
+ },
+ {
+  "key": "rules",
+  "label": "The rules",
+  "starts": "Rules:",
+  "why": "Only real links from the search, one per source, with a word on what makes each different."
+ }
+]

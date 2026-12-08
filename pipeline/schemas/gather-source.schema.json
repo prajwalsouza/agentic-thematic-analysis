@@ -1,0 +1,7 @@
+{"type":"object","additionalProperties":false,"required":["found","title","author","site","language","sections","facts","problem"],"properties":{
+ "found":{"type":"boolean"},"title":{"type":"string"},"author":{"type":"string"},"site":{"type":"string"},"language":{"type":"string"},
+ "sections":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["heading","lines"],"properties":{
+  "heading":{"type":"string"},"lines":{"type":"array","items":{"type":"string"}}}}},
+ "facts":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["name","value"],"properties":{
+  "name":{"type":"string"},"value":{"type":"string"}}}},
+ "problem":{"type":"string"}}}

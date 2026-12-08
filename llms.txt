@@ -1,0 +1,28 @@
+# Thematic
+
+> Thematic 0.1 is a file format for thematic analysis. In plain words, a Thematic file is a notebook nobody erases. Each decision is a new signed, dated line, so the file is both the current analysis and its history. Precisely, a Thematic file is UTF-8 JSON Lines (`.thematic.jsonl`), append-only. Every line is a record with `type`, `id`, `by` (an agent id) and `at` (ISO time), optionally `inputs` (ids it was derived from), `why`, `status` and `base` (the revision of the line it edits). A line with an existing id overwrites only the fields it carries; `null` removes a field. A revision is the first 12 hex characters of SHA-256 of the line as stored.
+
+Record types: project (optional `method`: ordered stages, each with `does` (search, code, structure, place, revise, link, describe, write, review), `unit` (query, candidate, source, batch, all), `sees`, `context`, `parallel`, `after`/`with`/`early`), agent (human, model with model/effort/tool/prompt sha256, or tool), source (with an optional `file` fingerprint), excerpt (`source`, `loc`, `quote`, `check`, `say`), code (`label`, `parent`, `order`, `def`), assign (`excerpt`, `code`, `fit`, `primary`), link (`from`, `to`, `rel`), note (`on`, `text`), report (the written answer: `kind` section, paragraph or sentence, `parent`, `order`, `text`, `cites` code and excerpt ids, `answers`), param (a variable: `of`, `key`, `kind` among binary, nominal, multi, ordinal, rank, count, ratio, interval, proportion, duration, date, datetime, text), view.
+
+## If you want to
+
+- Read or write the format: [spec/thematic-0.1.md](spec/thematic-0.1.md), [docs/guides/records.md](docs/guides/records.md)
+- Declare variables and filters: [docs/guides/variables.md](docs/guides/variables.md)
+- Point into PDFs, images, media, web pages, spreadsheets and code: [docs/guides/locators.md](docs/guides/locators.md)
+- Handle concurrent edits, Git, merging and compaction: [docs/guides/collaboration.md](docs/guides/collaboration.md)
+- Declare and check how a study is worked (its `method`): spec section *Method*; `python3 thematic/thematic.py audit FILE --runs data/runs`
+- Validate a file: `python3 thematic/thematic.py check FILE`, or `node thematic/thematic.js check FILE`, or the Rust `thematic check FILE`; all three agree (`python3 tests/conformance.py`) ([docs/guides/tools.md](docs/guides/tools.md))
+- Find a base revision for an edit: `python3 thematic/thematic.py revs FILE ID`
+- Explore or edit a file: `thematic/viewer.html?src=PATH` served over HTTP ([docs/guides/viewer.md](docs/guides/viewer.md))
+- Find a study's sources on the web when none are given (the method's `search` stage): `pipeline/search.py run STUDY --name … --question … --needs …` writes a package to `data/packages/STUDY/` ([docs/guides/models.md](docs/guides/models.md))
+- Code transcripts with a model, following the study's method: `pipeline/code_advice.py run CREATOR` ([docs/guides/models.md](docs/guides/models.md))
+- Compare with REFI-QDA, Web Annotation, DDI and others: [docs/comparison.md](docs/comparison.md)
+
+## Rules for agents
+
+- Never rewrite or reorder lines; append. Set `base` on every edit of an existing record.
+- Stamp `by`, `at` and `inputs` in code, not in model output, so a model cannot misreport its own provenance.
+- Check every quote against its source and record the result in `check`.
+- Follow the study's `method` (project line). By default each source is coded blind: one fresh call or subagent per source, given that source alone, with the stage's rule stated in its prompt, never coded inside your own conversation. Respect each stage's `parallel` and order, record each answer in the run log as it arrives, and run `thematic.py audit` afterwards.
+- Keep transcripts and quotes from real sources out of commits. They belong in `data/`.
+- When writing documentation, follow docs/documentation-writing.md: start each page and section with a plain picture, then the real terms, then the precise detail.

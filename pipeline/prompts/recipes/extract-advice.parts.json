@@ -1,0 +1,62 @@
+[
+ {
+  "key": "role",
+  "label": "The job",
+  "starts": "You are helping build",
+  "why": "One sentence of context so the model knows the answer becomes a catalogue, not a summary."
+ },
+ {
+  "key": "caption",
+  "label": "The caption",
+  "starts": "Creator:",
+  "why": "Creators often put a tip only in the caption, so the model reads it too."
+ },
+ {
+  "key": "transcript",
+  "label": "The numbered transcript",
+  "starts": "Transcript, one numbered segment",
+  "why": "Numbering every segment lets the model say where each quote is, and lets a script check it."
+ },
+ {
+  "key": "task",
+  "label": "What counts as advice",
+  "starts": "Task: list EVERY",
+  "why": "A wide definition, including advice implied by a story, so nothing practical is missed."
+ },
+ {
+  "key": "split",
+  "label": "One idea per item",
+  "starts": "- One idea per item",
+  "why": "Small, single ideas can be sorted into a tree later. Bundled ideas cannot."
+ },
+ {
+  "key": "quote",
+  "label": "Exact quote, character for character",
+  "starts": "- \"quote\":",
+  "why": "Models paraphrase. Asking for exact words makes the quote checkable against the transcript."
+ },
+ {
+  "key": "where",
+  "label": "Where it is",
+  "starts": "- \"source\":",
+  "why": "Segment numbers become the locator that links each piece of advice to its moment in the video."
+ },
+ {
+  "key": "context",
+  "label": "Why, example, situation",
+  "starts": "- \"why\":",
+  "why": "The situation each tip is for is what a later classifier uses to pick the right advice."
+ },
+ {
+  "key": "kind",
+  "label": "Kind and labels",
+  "starts": "- \"kind\":",
+  "why": "Do, don't, principle or exercise, plus a few labels, give the tree builder handles to group by."
+ },
+ {
+  "key": "honesty",
+  "label": "No invention",
+  "starts": "- If the video contains no advice",
+  "why": "An empty list is a valid answer. Sales pitches and invented tips are ruled out."
+ }
+]

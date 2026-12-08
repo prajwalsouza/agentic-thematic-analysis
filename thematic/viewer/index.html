@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thematic viewer</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Nunito:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
+<script>try{var r=document.documentElement,t=localStorage.getItem("thematic.theme")||"matte",p=localStorage.getItem("thematic.palette."+t);r.dataset.theme=t;if(p)r.dataset.palette=p}catch(e){document.documentElement.dataset.theme="matte"}</script>
+<style>
+/*DESIGN_TOKENS*/
+/*THEME_TOKENS*/
+/*STYLE*/
+</style>
+</head>
+<body>
+<aside id="side" aria-label="Sidebar">
+  <div class="top">
+    <a class="brand" href="#/tree" aria-label="Thematic, tag tree"><span class="ic"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="18" r="2.4" fill="var(--accent)"/></svg></span><span class="label">Thematic</span></a>
+    <button class="tog" id="tog"></button>
+  </div>
+  <nav class="nav" id="nav"></nav>
+  <div class="foot">
+    <div class="using" id="status"></div>
+    <a id="engine" href="#/settings/engines"></a>
+    <a id="settings" href="#/settings/appearance"></a>
+  </div>
+</aside>
+<main id="main"></main>
+<input type="file" id="filein" accept=".jsonl,.thematic,.sift,.zip,application/x-ndjson,application/json,application/zip,text/plain" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="droplay" aria-hidden="true"><div><span class="dico"></span><b>Drop a study to open it</b><small>A .thematic.jsonl file or a ZIP containing one</small></div></div>
+<script>
+const ICONS = /*ICONS*/;
+const HOME_COOKS_DEMO = /*HOME_COOKS_DEMO*/;
+const RECIPE_STUDIES_DEMO = /*RECIPE_STUDIES_DEMO*/;
+/*LIVE*/
+/*ENGINES*/
+/*APP*/
+</script>
+</body>
+</html>

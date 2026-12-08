@@ -1,0 +1,28 @@
+{
+ "runs": [
+  {
+   "id": "demo-extract",
+   "step": "extract",
+   "creator": "home-cooks",
+   "model": "small-coder",
+   "effort": "medium",
+   "started": "2026-11-21T10:20:00.000+02:00",
+   "ended": "2026-11-21T10:21:04.800+02:00",
+   "status": "done",
+   "events": "demo-extract.events.jsonl",
+   "demo": true
+  },
+  {
+   "id": "demo-assign",
+   "step": "assign",
+   "creator": "home-cooks",
+   "model": "small-coder",
+   "effort": "medium",
+   "started": "2026-11-21T10:21:20.000+02:00",
+   "ended": "2026-11-21T10:21:47.600+02:00",
+   "status": "done",
+   "events": "demo-assign.events.jsonl",
+   "demo": true
+  }
+ ]
+}

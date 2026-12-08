@@ -1,0 +1,7 @@
+[
+ {"key": "rule", "label": "How the call works", "starts": "How you are working", "why": "The stage's rule: one link, fetched alone, copied word for word."},
+ {"key": "study", "label": "The study", "starts": "Study:", "why": "The question the source is for."},
+ {"key": "needs", "label": "What to copy", "starts": "What the study needs", "why": "Which parts of the page matter, so the copy holds them and leaves the rest."},
+ {"key": "page", "label": "The page", "starts": "The page to fetch:", "why": "The one link this call is given."},
+ {"key": "rules", "label": "The rules", "starts": "Rules:", "why": "Copy, never reword; say when the page does not hold the source, so it is dropped rather than made up."}
+]

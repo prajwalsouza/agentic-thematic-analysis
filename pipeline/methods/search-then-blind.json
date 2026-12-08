@@ -1,0 +1,109 @@
+{
+ "name": "Search the web, code each source blind, build the tree, then describe the sources and write the report",
+ "about": "One call searches the web for pages and one fresh call per page copies it out word for word. Then each source is read by a fresh call that sees only that source, a first tree is built once five are coded, every excerpt is placed as it arrives, and the tree is revised once all are placed. Then each source is described as the questions need (for recipes, its region and tradition), and one call writes the report that answers the questions, citing the tags and excerpts behind every finding.",
+ "stages": [
+  {
+   "id": "search",
+   "does": "search",
+   "agent": "model:haiku-search",
+   "unit": "candidate",
+   "sees": [
+    "project"
+   ],
+   "context": "fresh",
+   "brief": "Recipes for one dish from as many regions, cultures and kinds of website as possible",
+   "want": 16,
+   "parallel": 3
+  },
+  {
+   "id": "code",
+   "does": "code",
+   "agent": "model:luna-extract",
+   "unit": "source",
+   "sees": [
+    "source"
+   ],
+   "context": "fresh",
+   "parallel": 3,
+   "after": "search"
+  },
+  {
+   "id": "tree",
+   "does": "structure",
+   "agent": "model:luna-tree",
+   "unit": "all",
+   "sees": [
+    "excerpt"
+   ],
+   "context": "fresh",
+   "after": "code",
+   "early": 5
+  },
+  {
+   "id": "place",
+   "does": "place",
+   "agent": "model:luna-assign",
+   "unit": "batch",
+   "batch": 60,
+   "sees": [
+    "code",
+    "excerpt"
+   ],
+   "context": "fresh",
+   "with": "code",
+   "parallel": 2
+  },
+  {
+   "id": "revise",
+   "does": "revise",
+   "agent": "model:luna-revise",
+   "unit": "all",
+   "sees": [
+    "code",
+    "excerpt",
+    "assign"
+   ],
+   "context": "fresh",
+   "after": "place",
+   "replace": true,
+   "parallel": 2
+  },
+  {
+   "id": "links",
+   "does": "link",
+   "agent": "model:luna-links",
+   "unit": "all",
+   "sees": [
+    "code",
+    "excerpt"
+   ],
+   "context": "fresh",
+   "after": "revise"
+  },
+  {
+   "id": "describe",
+   "does": "describe",
+   "agent": "model:luna-classify",
+   "unit": "all",
+   "sees": [
+    "source"
+   ],
+   "context": "fresh",
+   "after": "links"
+  },
+  {
+   "id": "write",
+   "does": "write",
+   "agent": "model:luna-write",
+   "unit": "all",
+   "sees": [
+    "project",
+    "code",
+    "excerpt",
+    "source"
+   ],
+   "context": "fresh",
+   "after": "describe"
+  }
+ ]
+}

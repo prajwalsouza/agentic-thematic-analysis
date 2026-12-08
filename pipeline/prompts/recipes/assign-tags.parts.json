@@ -1,0 +1,26 @@
+[
+ {
+  "key": "tree",
+  "label": "The codebook",
+  "starts": "You are applying",
+  "why": "The whole tree, indented by depth, with the only ids the model may use."
+ },
+ {
+  "key": "items",
+  "label": "The batch of advice",
+  "starts": "Advice items, one per line",
+  "why": "Sixty items at a time, each with its situation and exact quote."
+ },
+ {
+  "key": "rule",
+  "label": "Most specific node that fits",
+  "starts": "Task: for EVERY item",
+  "why": "Prefer a leaf. A branch only when the advice is about the whole branch."
+ },
+ {
+  "key": "fit",
+  "label": "Good or loose, and what is missing",
+  "starts": "If no tag fits",
+  "why": "Loose fits and misfits are evidence for the next revision of the tree."
+ }
+]

@@ -1,0 +1,32 @@
+{"type":"project","id":"project","name":"No version","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"tool:t","kind":"tool","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:a","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:b","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:x","label":"X","by":"tool:t"}
+{"type":"thing","id":"t:1","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:y","label":"Y","parent":"c:z","by":"model:ghost","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:z","label":"Z","parent":"c:y","by":"tool:t","at":"yesterday"}
+{"type":"source","id":"c:x","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:1","source":"s:missing","by":"tool:t","at":"2026-11-21T10:00:00+02:00","inputs":["s:missing","c:y"]}
+{"type":"code","id":"c:y","label":"Y2","by":"human:a","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:z","label":"Z2","base":"000000000000","by":"human:a","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:1","kind":"video","attrs":{"n":-1,"r":-2.5,"p":1.5,"pc":150,"d":"PT1M","d2":"later","dt":"2026-02-30","dt2":"2026-11-21","k":"maybe","o":4,"m":["a","z"],"rk":0,"q":7,"miss":-99,"tx":"free"},"file":{"path":"no-such-file.pdf","sha256":"00"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"source","id":"s:2","kind":"video","attrs":{"n":3,"r":2,"p":0.5,"pc":50,"d":12.5,"d2":"P1D","dt":"2026-11-21","dt2":"2026-11-21T10:00:00Z","k":true,"o":2,"m":["a"],"rk":1,"q":3,"miss":5,"tx":"x"},"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:n","of":"source","key":"attrs.n","kind":"count","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:r","of":"source","key":"attrs.r","kind":"number","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:p","of":"source","key":"attrs.p","kind":"proportion","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:pc","of":"source","key":"attrs.pc","kind":"proportion","unit":"%","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:d","of":"source","key":"attrs.d","kind":"duration","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:d2","of":"source","key":"attrs.d2","kind":"duration","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:dt","of":"source","key":"attrs.dt","kind":"date","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:dt2","of":"source","key":"attrs.dt2","kind":"date","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:k","of":"source","key":"attrs.k","kind":"boolean","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:o","of":"source","key":"attrs.o","kind":"ordinal","levels":[{"value":1,"label":"low"},{"value":2,"label":"mid"},{"value":3,"label":"high"}],"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:o2","of":"source","key":"attrs.o","kind":"ordinal","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:m","of":"source","key":"attrs.m","kind":"multi","levels":["a","b"],"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:rk","of":"source","key":"attrs.rk","kind":"rank","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:q","of":"source","key":"attrs.q","kind":"interval","min":0,"max":5,"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:miss","of":"source","key":"attrs.miss","kind":"count","missing":[-99],"by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:tx","of":"source","key":"attrs.tx","kind":"text","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"param","id":"p:bad","of":"case","key":"attrs.n","kind":"count","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"excerpt","id":"x:2","source":"s:1","quote":"unverified words","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}

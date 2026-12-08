@@ -1,0 +1,21 @@
+[package]
+name = "thematic"
+version = "0.1.0"
+edition = "2021"
+description = "Reference reader and tools for Thematic 0.1 files (.thematic.jsonl)"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "thematic"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+regex = "1"
+
+[profile.release]
+opt-level = 3

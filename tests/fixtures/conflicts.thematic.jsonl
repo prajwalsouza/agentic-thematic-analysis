@@ -1,0 +1,17 @@
+{"type":"project","id":"project","thematic":"0.1","name":"Fixture","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"tool:t","kind":"tool","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:a","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"agent","id":"human:b","kind":"human","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:1","label":"One","def":"First","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:1","label":"Uno","base":"5b9297c813af","by":"human:a","at":"2026-11-21T11:00:00+02:00"}
+{"type":"code","id":"c:1","label":"Eins","def":"Erste","base":"5b9297c813af","by":"human:b","at":"2026-11-21T11:01:00+02:00"}
+{"type":"code","id":"c:2","label":"Two","parent":"c:1","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:2","label":"Deux","base":"6f60ce1f4e59","by":"human:a","at":"2026-11-21T12:00:00+02:00"}
+{"type":"code","id":"c:2","label":"Zwei","base":"6f60ce1f4e59","by":"human:b","at":"2026-11-21T12:00:01+02:00"}
+{"type":"code","id":"c:2","order":3,"base":"6f60ce1f4e59","by":"human:a","at":"2026-11-21T12:00:02+02:00"}
+{"type":"code","id":"c:2","label":"Zwei","resolves":["ca72d8158f55","50fb26495fbe"],"base":"50fb26495fbe","by":"human:a","at":"2026-11-21T12:30:00+02:00"}
+{"type":"code","id":"c:3","label":"Gone","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+{"type":"code","id":"c:3","status":"retired","base":"0e176179630f","by":"human:a","at":"2026-11-21T13:00:00+02:00"}
+{"type":"code","id":"c:3","status":null,"base":"df0cbf7f3838","by":"human:b","at":"2026-11-21T13:30:00+02:00"}
+{"type":"code","id":"c:2","label":"Two","parent":"c:1","by":"tool:t","at":"2026-11-21T10:00:00+02:00"}
+// a comment line
