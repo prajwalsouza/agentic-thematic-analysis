@@ -6,6 +6,8 @@ This repository includes a file format called **Thematic**, an interactive viewe
 
 ## Try it
 
+[Open the live viewer on GitHub Pages](https://prajwalsouza.github.io/agentic-thematic-analysis/). It runs in your browser and includes both demos.
+
 1. Download or clone this repository. Open `thematic/viewer.html` in a browser.
 2. Choose **Open the demo** to see how invented home cooks learn. Choose **Recipe studies** to see a public summary of the chicken biryani and lasagne analyses. Both open without a model or server.
 3. Try the **Tree** to see the tags, **Sources** to see where evidence came from, or **Report** for the recipe findings. Drop another `.thematic.jsonl` file or a ZIP that contains one to open your own study.
